@@ -20,14 +20,18 @@ I’m Roy, a full-stack engineer and the founder of **[Fravell](https://fravell.
 - Browser automation, autonomous agents, MCP tools, and AI integrations
 - Media and streaming tools, scraping workflows, and developer utilities
 
-## Selected work
+## Work you can verify
+
+- **Vexli** · Fravell’s entertainment discovery app for films, series, anime, and Asian dramas. The public Android release includes APKs and SHA-256 checksums. [Try Vexli](https://vexli.online/) · [Android releases](https://github.com/roywalk3r/vexli-downloads/releases)
+- **Jay Ryteous School Complex** · I built a school management system for attendance, fees, assessments, and report cards. The case study shows how teachers submit scores, administrators approve them, and staff publish report cards. [Read the case study](https://fravell.com/work/jay-ryteous)
+- **VINTAGE-1** · A fantasy 8-bit computer with a Rust 6502 core, assembler, and WebAssembly console. The source and emulator tests are public. [Browse the source](https://github.com/roywalk3r/vintage) · [Read the tests](https://github.com/roywalk3r/vintage/tree/main/tests)
+
+## More selected work
 
 | Project | What I built |
 | --- | --- |
-| [Vexli](https://vexli.online/) | A Fravell product for discovering films, series, anime, and Asian dramas and keeping a watchlist. |
 | [Swift Tickets](https://swifttickets.net/) | An event ticketing platform for Liberia with mobile money payments. |
-| [Jay Ryteous School Complex](https://fravell.com/work/jay-ryteous) | A school management system for attendance, fees, assessments, and report cards, with an AI assistant for staff. |
-| [Fravell Warehouse and Invoicing](https://fravell.com/#studio) | Separate systems for stock and fulfilment, and for invoicing and collections. |
+| [Fravell Warehouse and Invoicing](https://fravell.com/#studio) | Systems for stock and fulfilment, and for invoicing and collections. The portfolio shows dashboard previews with demo data. |
 | [GNAAS KTU](https://gnaasktu.com/) | A site for the Koforidua Technical University Adventist student fellowship, with programmes and study resources. |
 
 ## Toolbox
