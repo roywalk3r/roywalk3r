@@ -4,7 +4,7 @@
 
 ### Full-stack engineer • automation builder • mobile enthusiast
 
-I build web and mobile products, APIs, automation systems, and AI-powered tools. Most of my current work is private, so this profile focuses on how I think and what I like building rather than exposing client or company code.
+I’m Roy, a full-stack engineer and the founder of **[Fravell](https://fravell.com/)**, an independent software studio. I build web and mobile products, custom business software, and AI assistants. Fravell also develops its own apps, including **[Vexli](https://vexli.online/)**.
 
 <a href="https://github.com/roywalk3r"><img src="https://img.shields.io/badge/GitHub-roywalk3r-181717?style=flat-square&logo=github" alt="GitHub"></a>
 <a href="mailto:aj.rory@proton.me"><img src="https://img.shields.io/badge/Email-aj.rory%40proton.me-6D4AFF?style=flat-square&logo=protonmail&logoColor=white" alt="Email"></a>
@@ -19,6 +19,16 @@ I build web and mobile products, APIs, automation systems, and AI-powered tools.
 - Mobile experiences with React Native, Flutter, and Android
 - Browser automation, autonomous agents, MCP tools, and AI integrations
 - Media and streaming tools, scraping workflows, and developer utilities
+
+## Selected work
+
+| Project | What I built |
+| --- | --- |
+| [Vexli](https://vexli.online/) | A Fravell product for discovering films, series, anime, and Asian dramas and keeping a watchlist. |
+| [Swift Tickets](https://swifttickets.net/) | An event ticketing platform for Liberia with mobile money payments. |
+| [Jay Ryteous School Complex](https://fravell.com/work/jay-ryteous) | A school management system for attendance, fees, assessments, and report cards, with an AI assistant for staff. |
+| [Fravell Warehouse and Invoicing](https://fravell.com/#studio) | Separate systems for stock and fulfilment, and for invoicing and collections. |
+| [GNAAS KTU](https://gnaasktu.com/) | A site for the Koforidua Technical University Adventist student fellowship, with programmes and study resources. |
 
 ## Toolbox
 
@@ -65,6 +75,7 @@ I write poetry too — usually about sorrow, love, and the strange places where 
 
 If you’re building something interesting in automation, AI, mobile, media, or full-stack product engineering, I’d love to hear about it.
 
+- **Studio:** [fravell.com](https://fravell.com/)
 - **Email:** [aj.rory@proton.me](mailto:aj.rory@proton.me)
 - **Instagram:** [@aerk_tech](https://instagram.com/aerk_tech)
 
